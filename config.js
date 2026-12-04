@@ -4,5 +4,5 @@
 window.ASSINADOR_CONFIG = {
   supabaseUrl: 'https://xvqgdoqowniahzodcvrq.supabase.co',
   supabaseKey: 'sb_publishable_itepZXUyAwKAjXnnBGZP8w_fZncj90v',
-  appUrl: 'https://advocaciamelofranco-afk.github.io/assinador/'
+  appUrl: 'https://assinar.advocaciamelofranco.com.br/'
 };
